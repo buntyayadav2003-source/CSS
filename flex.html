@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex</title>
+    <style>
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .gallery img {
+            width: calc(33.33% - 20px);
+            aspect-ratio: 1.1;
+            border-radius: 50%;
+            object-fit: cover;
+            min-width: 150px;
+        }
+
+        .containerone {
+            width: 600px;
+            height: 600px;
+            background-color: rgba(105, 105, 105, 0.126);
+            display: flex;
+            flex-direction: row;
+            color: rgb(23, 20, 20);
+        }
+
+        .Box1 {
+
+            background-color: blue;
+        }
+
+        .Box2 {
+
+            background-color: blue;
+        }
+
+        .box3 {
+
+            background-color: blue;
+        }
+
+        .Box1 {
+            order: 1;
+        }
+
+        .Box2 {
+            order: 2;
+        }
+
+        .containertwo {
+            width: 600px;
+            height: 600px;
+            background-color: rgba(105, 105, 105, 0.126);
+            display: flex;
+            flex-wrap: wrap;
+            color: rgb(20, 23, 26);
+        }
+
+        .Box4 {
+            background-color: blue;
+        }
+
+        .Box5 {
+            background-color: blue;
+        }
+
+        .box6 {
+            background-color: blue;
+        }
+
+        .containerthree {
+            width: 600px;
+            height: 600px;
+            background-color: rgba(105, 105, 105, 0.126);
+            display: flex;
+            flex-wrap: wrap;
+            color: rgb(14, 15, 16);
+        }
+
+        .box {
+            background-color: blue;
+            flex: 1;
+        }
+
+        .lengthyBox {
+            width: 550px;
+            background-color: forestgreen;
+            flex: 2;
+        }
+
+        .Box7 {
+            width: 150px;
+            background-color: blue;
+        }
+
+        .Box8 {
+            width: 150px;
+            background-color: blue;
+        }
+
+        .containerfour {
+            width: 600px;
+            height: 600px;
+            background-color: rgba(105, 105, 105, 0.126);
+            display: flex;
+            flex-wrap: wrap;
+            color: rgb(14, 14, 15);
+        }
+
+        .box {
+            background-color: blue;
+        }
+
+        .sourabhBox {
+            background-color: forestgreen;
+        }
+
+        .Box10 {
+
+            background-color: blue;
+        }
+
+        .Box11 {
+
+            background-color: blue;
+        }
+
+        @media screen and (max-width:400px) {
+            .containerone {
+                flex-direction: column;
+            }
+
+            .Box1 {
+                order: 1;
+            }
+
+            .BOX2 {
+                order: 2;
+            }
+
+            .BOX3 {
+                order: 3;
+            }
+
+            .containertwo {
+                flex-direction: column;
+            }
+
+            .containerthree {
+                flex-direction: column;
+            }
+
+            .containerfour {
+                flex-direction: column;
+            }
+
+            .gallery{
+                flex-direction:wrap;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="containerone">
+        <div class="Box1">Child </div>
+        <div class="Box2">This some longer content</div>
+        <div class="box3">Child</div>
+
+    </div>
+
+    <div class="containertwo">
+        <div class="Box4">Child </div>
+        <div class="Box5">child</div>
+        <div class="box6">Child</div>
+
+    </div>
+    <div class="containerthree">
+        <div class="Box7">child</div>
+        <div class="Box8">child</div>
+        <div class=" lengthyBox box9">child</div>
+    </div>
+
+    </div>
+    <div class="containerfour">
+        <div class="Box10">child</div>
+        <div class="Box11">Now this lot of content that goes here to be honest we should be wary of changes</div>
+        <div class="sourabhBox Box12">child</div>
+    </div>
+
+    <div class="gallery">
+        <img src="../assets/Terror1.webp" alt="">
+        <img src="../assets/terror2.jpg" alt="">
+        <img src="../assets/terror3.jpg" alt="">
+        <img src="https://mystickermania.com/cdn/stickers/cartoons/oggy-cockroaches-oggy-512x512.png" alt="">
+        <img src="../assets/jack.jpg" alt="">
+        <img src="../assets/jahpalu.jpg" alt="">
+        <img src="../assets/taplu.jpg" alt="">
+        <img src="../assets/taplu.jpg" alt="">
+        <img src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUycGxvNndscnR2dTdlZXlieTJlbDUzZTkzc2E0bXQ3cWRyOHFxb3RndyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kiBdw1CLjIxeoK1r48/giphy.gif"
+            alt="">
+    </div>
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="#" class="logo">logo</a>
+            <a href="#">Home</a>
+            <a href="">products</a>
+            <a href="">services</a>
+        </div>
+
+        <form class="search-form">
+            <label for="usersearch"></label>
+            <input type="text" placeholder="search">
+            <button type="submit">go</button>
+        </form>
+    </nav>
+</body>
+
+</html>
